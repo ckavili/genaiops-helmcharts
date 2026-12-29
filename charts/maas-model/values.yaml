@@ -1,0 +1,35 @@
+# Your OpenShift user name (e.g. user1)
+USER_NAME: ""
+
+# The model, as MaaS will know it: publishers/<namespace>/models/<name>
+name: socratic-model
+displayName: "Socratic Math Tutor"
+description: "Qwen2-0.5B fine-tuned with LoRA to tutor the Socratic way"
+
+# MaaS tenant namespace (MaaSAuthPolicy). Users allowed to call the model; empty: only USER_NAME.
+maasNamespace: models-as-a-service
+allowedUsers: []
+
+# Where the model lives. Empty: the modelcar you pushed from your workbench,
+# oci://image-registry.openshift-image-registry.svc:5000/<USER_NAME>-canopy/<name>:<version>
+uri: ""
+version: 0.0.1
+# The namespace whose image registry holds the modelcar (the model is pulled from there)
+imageNamespace: ""   # empty: <USER_NAME>-canopy
+
+# vLLM on CPU: the RHOAI preset (it reserves a fixed KV cache with VLLM_CPU_KVCACHE_SPACE)
+preset: v3-6-0-kserve-config-llm-template-cpu
+args:
+  - --max-model-len=2048
+env:
+  # GiB of KV cache. The preset's 4 GiB doesn't fit next to the model in 8Gi; 1 GiB holds thousands of
+  # tokens for a 0.5B model.
+  - name: VLLM_CPU_KVCACHE_SPACE
+    value: "1"
+resources:
+  requests:
+    cpu: "2"
+    memory: 6Gi
+  limits:
+    cpu: "4"
+    memory: 8Gi
