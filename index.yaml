@@ -19,6 +19,27 @@ entries:
   canopy-doc-ingestion-pipeline:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-29T10:16:35.2310824Z"
+    description: A Helm chart for Canopy Doc Ingestion Pipeline using Tekton and Kubeflow
+    digest: afe6fa29c4c4c7bab6339781bfbc934e2f04d74216715bf05a57bbba4eccfec9
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.flaticon.com/512/10988/10988074.png
+    keywords:
+    - tekton
+    - kubeflow
+    - testing
+    - llm
+    - canopy
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: canopy-doc-ingestion-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-doc-ingestion-pipeline-0.0.11/canopy-doc-ingestion-pipeline-0.0.11.tgz
+    version: 0.0.11
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-05-28T15:33:16.781287957Z"
     description: A Helm chart for Canopy Doc Ingestion Pipeline using Tekton and Kubeflow
     digest: a260b22c00144f605c7fa51648712088914abc3c3569f398a0e3ec1754fee163
@@ -123,6 +144,27 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/canopy-doc-ingestion-pipeline-0.0.2/canopy-doc-ingestion-pipeline-0.0.2.tgz
     version: 0.0.2
   canopy-evals-pipeline:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-29T10:16:35.494951824Z"
+    description: A Helm chart for Canopy Evals Pipeline using Tekton and Kubeflow
+    digest: 243c2b7a67698df0d065208a76cf3c6033264cd6aec8e82bfaf4a688db2d503e
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.freepik.com/256/11501/11501870.png?semt=ais_white_label
+    keywords:
+    - tekton
+    - kubeflow
+    - testing
+    - llm
+    - canopy
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: canopy-evals-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-evals-pipeline-0.0.15/canopy-evals-pipeline-0.0.15.tgz
+    version: 0.0.15
   - apiVersion: v2
     appVersion: "1.0"
     created: "2026-05-29T16:15:08.283657297Z"
@@ -333,6 +375,19 @@ entries:
     version: 0.0.1
   canopy-grafana:
   - apiVersion: v2
+    created: "2026-12-29T10:16:35.747995624Z"
+    description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
+    digest: 4d7395ba5e85d960d1310e1b29d6d382b00b5fc26db8a07599c23da773742452
+    home: https://rhoai-genaiops.github.io/genaiops/
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: canopy-grafana
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-grafana-0.0.12/canopy-grafana-0.0.12.tgz
+    version: 0.0.12
+  - apiVersion: v2
     created: "2026-11-20T12:04:48.905893374Z"
     description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
     digest: eb374fc398cbd40263f11be67209505591ce3e6827b9adcab46a6fe5dafcee67
@@ -498,6 +553,20 @@ entries:
     version: 0.0.1
   dspa:
   - apiVersion: v2
+    created: "2026-12-29T10:16:35.958906274Z"
+    description: "A little Helm chart for Data Science Pipeline Application \U0001F408"
+    digest: eaee044f4ab1e95bf9c81b393eb395a6220bae425f276e45cf1c317a9f36e477
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://cdn-icons-png.flaticon.com/512/16990/16990376.png
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: dspa
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/dspa-1.0.7/dspa-1.0.7.tgz
+    version: 1.0.7
+  - apiVersion: v2
     created: "2026-05-28T15:33:17.692725153Z"
     description: "A little Helm chart for Data Science Pipeline Application \U0001F408"
     digest: aa693489e771c5b24883733e6044ec9a018d2fa256eaa63405f909954d034776
@@ -617,6 +686,29 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/guardrails-orchestrator-1.0.0/guardrails-orchestrator-1.0.0.tgz
     version: 1.0.0
   llama-stack-operator-instance:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-12-29T10:16:36.229352382Z"
+    description: "A Helm chart for OGX (Llama Stack) Operator instances \U0001F999"
+    digest: 8827e5e4c914866fb580b69400e83d3e23711ffacf4843ebd68dd8dddfd702f4
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://aiagentframeworks.ai/content/images/2024/11/llama-stack.png
+    keywords:
+    - llama-stack
+    - ai
+    - operator
+    - instance
+    - mcp
+    - agents
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: llama-stack-operator-instance
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/llama-stack-operator-instance-1.1.56/llama-stack-operator-instance-1.1.56.tgz
+    version: 1.1.56
   - apiVersion: v2
     appVersion: latest
     created: "2026-05-28T15:33:17.92625301Z"
@@ -1851,7 +1943,63 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/llama-stack-playground-1.0.0/llama-stack-playground-1.0.0.tgz
     version: 1.0.0
+  maas-model:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-29T10:16:36.439695627Z"
+    description: Publish your own model through OpenShift AI Models-as-a-Service (LLMInferenceService
+      on vLLM CPU + MaaSModelRef)
+    digest: ab9314f9baacab4ef25a3d36f7f529736ed698008d3e5364815582363ff66522
+    maintainers:
+    - name: ckavili
+    name: maas-model
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/maas-model-0.0.2/maas-model-0.0.2.tgz
+    version: 0.0.2
+  maas-subscription:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-29T10:16:36.669147248Z"
+    description: Subscribe to the AI501 shared models in OpenShift AI Models-as-a-Service
+      (MaaSSubscription)
+    digest: 83a2a14cfb9c935355305c61c6769fe732110314018249a36800938e140b4d78
+    maintainers:
+    - name: ckavili
+    name: maas-subscription
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/maas-subscription-0.0.1/maas-subscription-0.0.1.tgz
+    version: 0.0.1
+  mcp-gateway:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-29T10:16:36.858863944Z"
+    description: MCP Gateway (Red Hat Connectivity Link) for Canopy - one endpoint
+      that federates the tools of several MCP servers
+    digest: 2c5caf9b97e7a1e55c07bcc146b67728539ecd52d643b13711cd35ca1c984c7c
+    maintainers:
+    - name: ckavili
+    name: mcp-gateway
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/mcp-gateway-0.0.1/mcp-gateway-0.0.1.tgz
+    version: 0.0.1
   milvus:
+  - apiVersion: v2
+    created: "2026-12-29T10:16:37.210623703Z"
+    dependencies:
+    - name: milvus
+      repository: https://zilliztech.github.io/milvus-helm/
+      version: 4.2.52
+    description: A Helm chart to deploy Milvus (standalone, with Attu) for the Canopy
+      RAG exercises
+    digest: 8e295ee93115729f9177bdb733a1376df14c6d624639f384c686a9936fc46e7c
+    icon: https://raw.githubusercontent.com/milvus-io/artwork/master/icon/color/milvus-icon-color.png
+    name: milvus
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/milvus-1.0.1/milvus-1.0.1.tgz
+    version: 1.0.1
   - apiVersion: v2
     created: "2025-09-12T12:37:53.622421219Z"
     dependencies:
@@ -1952,6 +2100,19 @@ entries:
   nemo-guardrails-orchestrator:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-29T10:16:37.433543364Z"
+    description: A Helm chart for NeMo Guardrails deployment for Canopy GenAIOps platform
+    digest: 3dd66f179e17ed1bb2de3a8160392fc863e67f42a7614f13461e23ff1fb885f0
+    icon: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cd1699c1-baaa-4632-8a2f-c609bcb3cb0e/dj6vk69-1d8e3045-f7be-4bc1-a057-8a1e56f1e149.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jZDE2OTljMS1iYWFhLTQ2MzItOGEyZi1jNjA5YmNiM2NiMGUvZGo2dms2OS0xZDhlMzA0NS1mN2JlLTRiYzEtYTA1Ny04YTFlNTZmMWUxNDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.bauHgF1CNymMtcr0lH9r0wiefN-s4ZQLtzWlHyndSMw
+    maintainers:
+    - name: ckavili
+    name: nemo-guardrails-orchestrator
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/nemo-guardrails-orchestrator-0.0.6/nemo-guardrails-orchestrator-0.0.6.tgz
+    version: 0.0.6
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-05-28T15:33:18.13758808Z"
     description: A Helm chart for NeMo Guardrails deployment for Canopy GenAIOps platform
     digest: fb78c8c09fafe68624c6a14ce68233786753d641ee5f94bda239859f4c50f176
@@ -1964,6 +2125,27 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/nemo-guardrails-orchestrator-0.0.3/nemo-guardrails-orchestrator-0.0.3.tgz
     version: 0.0.3
   prompt-promotion-pipeline:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-29T10:16:37.719018413Z"
+    description: A Helm chart for Prompt Promotion Pipeline - updates production config
+      when a prompt is tagged as prod in MLflow
+    digest: f2a2e2ac8f8b8534602bc43a022c959afff72ba212dda61e466f0e7d2a53433f
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.freepik.com/256/11501/11501870.png?semt=ais_white_label
+    keywords:
+    - tekton
+    - mlflow
+    - prompt
+    - gitops
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: prompt-promotion-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/prompt-promotion-pipeline-0.0.2/prompt-promotion-pipeline-0.0.2.tgz
+    version: 0.0.2
   - apiVersion: v2
     appVersion: "1.0"
     created: "2026-05-28T15:33:18.350243866Z"
@@ -1985,7 +2167,43 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/prompt-promotion-pipeline-0.0.1/prompt-promotion-pipeline-0.0.1.tgz
     version: 0.0.1
+  s4:
+  - apiVersion: v2
+    appVersion: 0.4.2
+    created: "2026-12-29T10:16:37.945994551Z"
+    description: "S4 (Super Simple Storage Service) - lightweight S3-compatible storage
+      with a web UI \U0001FAA3"
+    digest: 11aba59368f8f4424d80582a59ce416d844e228553565e07bd0e036e72e91957
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://cdn-icons-png.flaticon.com/512/2676/2676169.png
+    keywords:
+    - s3
+    - storage
+    - object-storage
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: s4
+    sources:
+    - https://github.com/rh-aiservices-bu/s4
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/s4-1.0.0/s4-1.0.0.tgz
+    version: 1.0.0
   token-visualizer:
+  - apiVersion: v2
+    created: "2026-12-29T10:16:38.152664196Z"
+    description: "A Helm chart for token visualizer for AI501 GenAIOps Enablement\U0001F4C8"
+    digest: ef927ab643a9380e4779a04699a3172aabb2e7fd0df34ad734a27fab92b8d2f9
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://cdn-icons-png.flaticon.com/512/2165/2165640.png
+    maintainers:
+    - name: claudecode
+    name: token-visualizer
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/token-visualizer-1.0.4/token-visualizer-1.0.4.tgz
+    version: 1.0.4
   - apiVersion: v2
     created: "2026-09-30T05:26:05.26142141Z"
     description: "A Helm chart for token visualizer for AI501 GenAIOps Enablement\U0001F4C8"
@@ -2022,4 +2240,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/token-visualizer-1.0.1/token-visualizer-1.0.1.tgz
     version: 1.0.1
-generated: "2026-11-20T12:04:48.906066087Z"
+generated: "2026-12-29T10:16:38.153042377Z"
