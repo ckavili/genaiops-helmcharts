@@ -146,6 +146,27 @@ entries:
   canopy-evals-pipeline:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-29T18:18:22.634032891Z"
+    description: A Helm chart for Canopy Evals Pipeline using Tekton and Kubeflow
+    digest: 9056eadb6bad3e73f151be8c7a292302178f2980be14145347ecbdae0dd981e7
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.freepik.com/256/11501/11501870.png?semt=ais_white_label
+    keywords:
+    - tekton
+    - kubeflow
+    - testing
+    - llm
+    - canopy
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: canopy-evals-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-evals-pipeline-0.0.16/canopy-evals-pipeline-0.0.16.tgz
+    version: 0.0.16
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-12-29T10:16:35.494951824Z"
     description: A Helm chart for Canopy Evals Pipeline using Tekton and Kubeflow
     digest: 243c2b7a67698df0d065208a76cf3c6033264cd6aec8e82bfaf4a688db2d503e
@@ -374,6 +395,19 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/canopy-evals-pipeline-0.0.1/canopy-evals-pipeline-0.0.1.tgz
     version: 0.0.1
   canopy-grafana:
+  - apiVersion: v2
+    created: "2026-12-29T18:18:22.893818752Z"
+    description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
+    digest: 2e1338d905636c7f10d2c20e21f179bbe02886679632ae1c473348c811e07147
+    home: https://rhoai-genaiops.github.io/genaiops/
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: canopy-grafana
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-grafana-0.0.13/canopy-grafana-0.0.13.tgz
+    version: 0.0.13
   - apiVersion: v2
     created: "2026-12-29T10:16:35.747995624Z"
     description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
@@ -2170,6 +2204,29 @@ entries:
   s4:
   - apiVersion: v2
     appVersion: 0.4.2
+    created: "2026-12-29T18:18:23.202486216Z"
+    description: "S4 (Super Simple Storage Service) - lightweight S3-compatible storage
+      with a web UI \U0001FAA3"
+    digest: 00a98c80ad87ed6fcc884b92bce3b946ba8e4fd2174c82e11235151454901d79
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://cdn-icons-png.flaticon.com/512/2676/2676169.png
+    keywords:
+    - s3
+    - storage
+    - object-storage
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: s4
+    sources:
+    - https://github.com/rh-aiservices-bu/s4
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/s4-1.0.2/s4-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
+    appVersion: 0.4.2
     created: "2026-12-29T10:16:37.945994551Z"
     description: "S4 (Super Simple Storage Service) - lightweight S3-compatible storage
       with a web UI \U0001FAA3"
@@ -2240,4 +2297,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/token-visualizer-1.0.1/token-visualizer-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-29T10:16:38.153042377Z"
+generated: "2026-12-29T18:18:23.202769868Z"
