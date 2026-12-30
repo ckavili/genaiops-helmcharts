@@ -2203,6 +2203,29 @@ entries:
     version: 0.0.1
   s4:
   - apiVersion: v2
+    appVersion: 0.6.0-dev-83f880e
+    created: "2026-12-30T15:43:57.657459646Z"
+    description: "S4 (Super Simple Storage Service) - lightweight S3-compatible storage
+      with a web UI \U0001FAA3"
+    digest: ea122259c57d947e19d29ec17ca754efb8915e9db3e3f7558f8e7c2cefba7127
+    home: https://rhoai-genaiops.github.io/genaiops/
+    icon: https://cdn-icons-png.flaticon.com/512/2676/2676169.png
+    keywords:
+    - s3
+    - storage
+    - object-storage
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: s4
+    sources:
+    - https://github.com/rh-aiservices-bu/s4
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/s4-1.0.3/s4-1.0.3.tgz
+    version: 1.0.3
+  - apiVersion: v2
     appVersion: 0.4.2
     created: "2026-12-29T18:18:23.202486216Z"
     description: "S4 (Super Simple Storage Service) - lightweight S3-compatible storage
@@ -2297,4 +2320,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/token-visualizer-1.0.1/token-visualizer-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-29T18:18:23.202769868Z"
+generated: "2026-12-30T15:43:57.657672082Z"
