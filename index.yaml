@@ -396,6 +396,19 @@ entries:
     version: 0.0.1
   canopy-grafana:
   - apiVersion: v2
+    created: "2026-12-30T16:50:47.072284155Z"
+    description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
+    digest: ac0fa31470ff47a53ff9dc656bcd89e0466c53e3d4301352829fa10126019541
+    home: https://rhoai-genaiops.github.io/genaiops/
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: canopy-grafana
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-grafana-0.0.14/canopy-grafana-0.0.14.tgz
+    version: 0.0.14
+  - apiVersion: v2
     created: "2026-12-29T18:18:22.893818752Z"
     description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
     digest: 2e1338d905636c7f10d2c20e21f179bbe02886679632ae1c473348c811e07147
@@ -2134,6 +2147,19 @@ entries:
   nemo-guardrails-orchestrator:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-30T16:50:47.378307997Z"
+    description: A Helm chart for NeMo Guardrails deployment for Canopy GenAIOps platform
+    digest: 4c0332b96388af7b0e968039f4d3499952484d0818871b8a9f95a92565204246
+    icon: https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cd1699c1-baaa-4632-8a2f-c609bcb3cb0e/dj6vk69-1d8e3045-f7be-4bc1-a057-8a1e56f1e149.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jZDE2OTljMS1iYWFhLTQ2MzItOGEyZi1jNjA5YmNiM2NiMGUvZGo2dms2OS0xZDhlMzA0NS1mN2JlLTRiYzEtYTA1Ny04YTFlNTZmMWUxNDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.bauHgF1CNymMtcr0lH9r0wiefN-s4ZQLtzWlHyndSMw
+    maintainers:
+    - name: ckavili
+    name: nemo-guardrails-orchestrator
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/nemo-guardrails-orchestrator-0.0.7/nemo-guardrails-orchestrator-0.0.7.tgz
+    version: 0.0.7
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2026-12-29T10:16:37.433543364Z"
     description: A Helm chart for NeMo Guardrails deployment for Canopy GenAIOps platform
     digest: 3dd66f179e17ed1bb2de3a8160392fc863e67f42a7614f13461e23ff1fb885f0
@@ -2320,4 +2346,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/token-visualizer-1.0.1/token-visualizer-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-30T15:43:57.657672082Z"
+generated: "2026-12-30T16:50:47.37878314Z"
