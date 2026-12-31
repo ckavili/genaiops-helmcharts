@@ -19,6 +19,27 @@ entries:
   canopy-doc-ingestion-pipeline:
   - apiVersion: v2
     appVersion: "1.0"
+    created: "2026-12-31T11:23:41.732833767Z"
+    description: A Helm chart for Canopy Doc Ingestion Pipeline using Tekton and Kubeflow
+    digest: 6d4b7e4b04653640f096e504cc0b77cb4b069f22c8f34befb541cdecf9f9dca0
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.flaticon.com/512/10988/10988074.png
+    keywords:
+    - tekton
+    - kubeflow
+    - testing
+    - llm
+    - canopy
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: canopy-doc-ingestion-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-doc-ingestion-pipeline-0.0.12/canopy-doc-ingestion-pipeline-0.0.12.tgz
+    version: 0.0.12
+  - apiVersion: v2
+    appVersion: "1.0"
     created: "2026-12-29T10:16:35.2310824Z"
     description: A Helm chart for Canopy Doc Ingestion Pipeline using Tekton and Kubeflow
     digest: afe6fa29c4c4c7bab6339781bfbc934e2f04d74216715bf05a57bbba4eccfec9
@@ -144,6 +165,27 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/canopy-doc-ingestion-pipeline-0.0.2/canopy-doc-ingestion-pipeline-0.0.2.tgz
     version: 0.0.2
   canopy-evals-pipeline:
+  - apiVersion: v2
+    appVersion: "1.0"
+    created: "2026-12-31T11:23:41.959152816Z"
+    description: A Helm chart for Canopy Evals Pipeline using Tekton and Kubeflow
+    digest: 7ec45d74681ccabd4d92157b231552dc6ac041cfe11758a93d26165ce35712da
+    home: https://github.com/rhoai-genaiops/genaiops-helmcharts
+    icon: https://cdn-icons-png.freepik.com/256/11501/11501870.png?semt=ais_white_label
+    keywords:
+    - tekton
+    - kubeflow
+    - testing
+    - llm
+    - canopy
+    maintainers:
+    - email: genai@redhat.com
+      name: GenAI Team
+    name: canopy-evals-pipeline
+    type: application
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-evals-pipeline-0.0.22/canopy-evals-pipeline-0.0.22.tgz
+    version: 0.0.22
   - apiVersion: v2
     appVersion: "1.0"
     created: "2026-12-29T18:18:22.634032891Z"
@@ -395,6 +437,19 @@ entries:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/canopy-evals-pipeline-0.0.1/canopy-evals-pipeline-0.0.1.tgz
     version: 0.0.1
   canopy-grafana:
+  - apiVersion: v2
+    created: "2026-12-31T11:23:42.173057482Z"
+    description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
+    digest: 74750bfd381b264355078bf68942221e4d14ce7bb8cbf23c0fbd9869176b37fe
+    home: https://rhoai-genaiops.github.io/genaiops/
+    maintainers:
+    - name: RHRolun
+    - name: rcarrata
+    - name: ckavili
+    name: canopy-grafana
+    urls:
+    - https://github.com/ckavili/genaiops-helmcharts/releases/download/canopy-grafana-0.0.15/canopy-grafana-0.0.15.tgz
+    version: 0.0.15
   - apiVersion: v2
     created: "2026-12-30T16:50:47.072284155Z"
     description: "A Helm chart for enable and deploy Canopy Grafana Dashboard \U0001F4CA"
@@ -2346,4 +2401,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/genaiops-helmcharts/releases/download/token-visualizer-1.0.1/token-visualizer-1.0.1.tgz
     version: 1.0.1
-generated: "2026-12-30T16:50:47.37878314Z"
+generated: "2026-12-31T11:23:42.17323481Z"
